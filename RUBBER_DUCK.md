@@ -36,8 +36,7 @@ file on disk. No socket file = no daemon = `FileNotFoundError`. Rancher
 Desktop uses `~/.rd/docker.sock` instead of the default `/var/run/docker.sock`,
 requiring `DOCKER_HOST` to be set explicitly.
 
-**Real error encountered:**
-FileNotFoundError(2, 'No such file or directory')
+**Real error encountered:** `FileNotFoundError(2, 'No such file or directory')`
 **Fix:** `export DOCKER_HOST=unix://$HOME/.rd/docker.sock`
 
 ---
