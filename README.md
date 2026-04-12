@@ -55,7 +55,7 @@ uv run python -m docker_tui.main
 Add the `export` line to your `~/.zshrc` to make it permanent.
 
 ## Project structure
-
+```bash
 docker-tui/
 ├── docker_tui/
 │   ├── init.py
@@ -67,6 +67,7 @@ docker-tui/
 ├── JOURNAL.md        # Engineering decisions and learnings
 ├── RUBBER_DUCK.md    # Rubber duck debugging log
 └── README.md
+```
 
 ## Roadmap
 
